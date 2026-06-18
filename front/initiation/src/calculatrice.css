@@ -1,0 +1,29 @@
+.calculatrice{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.calculatrice * {
+    margin: 20px 0px;
+}
+.calculatrice span{
+    font-size: 100px;
+}
+.calculatrice input{
+    height: 50px;
+    border-radius: 20%;
+}
+.ops{
+    display: flex;
+    flex-wrap: wrap;
+}
+.ops button {
+    margin:15px;
+    height: 40px;
+    width: 40px;
+    font-size: 25px;
+    background-color: darkorchid;
+    color: black;
+    border-radius: 20%;
+}

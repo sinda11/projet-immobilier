@@ -1,0 +1,30 @@
+.iconcontainer{
+    background-color: #DC143C;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 10px 8px 21px 1px grey ;
+    cursor: pointer;
+}
+.la-times{
+    font-size: 40px ;
+    color: white;
+}
+.la-plus{
+    font-size: 40px ;
+    color: white;
+}
+.la-trash-alt{
+    color: #DC143C;
+    font-size: 35px;
+    cursor: pointer;
+}
+.la-pencil-alt{
+    color:#228B22;
+    font-size: 35px;
+    cursor: pointer;
+    margin-right: 30px;
+}
